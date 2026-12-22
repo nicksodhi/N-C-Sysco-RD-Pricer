@@ -2,21 +2,15 @@
   "rd": {
     "12728": {
       "price": 4.2,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 4.2,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 4.2,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 4.2,
@@ -67,6 +61,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 4.2,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 4.2,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -75,21 +75,15 @@
     },
     "13417": {
       "price": 15.79,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 15.79,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 15.79,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 15.79,
@@ -143,26 +137,26 @@
           "price": 15.79,
           "source": "scraped_rd",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 15.79,
+          "source": "scraped_rd",
+          "confidence": "medium"
         }
       ]
     },
     "14785": {
       "price": 37.3,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 37.3,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 37.3,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.559Z",
           "price": 37.3,
@@ -216,26 +210,26 @@
           "price": 37.3,
           "source": "scraped_rd",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 37.3,
+          "source": "scraped_rd",
+          "confidence": "medium"
         }
       ]
     },
     "16200": {
       "price": 8.09,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 8.09,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 8.09,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 8.09,
@@ -286,6 +280,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 8.09,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 8.09,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -294,21 +294,15 @@
     },
     "21039": {
       "price": 18.19,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 18.19,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 18.19,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 18.19,
@@ -359,6 +353,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 18.19,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 18.19,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -367,21 +367,15 @@
     },
     "21051": {
       "price": 21.19,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 21.19,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 21.2,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 21.2,
@@ -432,6 +426,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 21.19,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 21.19,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -440,21 +440,15 @@
     },
     "25267": {
       "price": 11.2,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 11.2,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 11.2,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 11.2,
@@ -505,6 +499,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 11.2,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 11.2,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -513,21 +513,15 @@
     },
     "29268": {
       "price": 16.69,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 16.69,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 16.69,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 16.69,
@@ -581,26 +575,26 @@
           "price": 16.69,
           "source": "scraped_rd",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 16.69,
+          "source": "scraped_rd",
+          "confidence": "medium"
         }
       ]
     },
     "40138": {
-      "price": 10.5,
-      "date": "2026-12-21T13:00:55.313Z",
+      "price": 10.39,
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "each",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 10.5,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 8.38,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 8.38,
@@ -652,6 +646,12 @@
         {
           "date": "2026-12-21T13:00:55.313Z",
           "price": 10.5,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 10.39,
           "source": "scraped_rd",
           "confidence": "medium"
         }
@@ -732,21 +732,15 @@
     },
     "42504": {
       "price": 3.19,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "each",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 3.19,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 3.19,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 3.19,
@@ -797,6 +791,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 3.19,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 3.19,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -805,21 +805,15 @@
     },
     "42513": {
       "price": 28.89,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 28.89,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 28.55,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 28.79,
@@ -873,26 +867,26 @@
           "price": 28.89,
           "source": "scraped_rd",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 28.89,
+          "source": "scraped_rd",
+          "confidence": "medium"
         }
       ]
     },
     "42545": {
       "price": 19.88,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
-      "prevPrice": 18.2,
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
+      "prevPrice": 19.88,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 18.2,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 18.2,
@@ -946,26 +940,26 @@
           "price": 19.88,
           "source": "scraped_rd",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 19.88,
+          "source": "scraped_rd",
+          "confidence": "medium"
         }
       ]
     },
     "42566": {
       "price": 4.39,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 4.39,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 4.65,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 4.59,
@@ -1016,6 +1010,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 4.39,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 4.39,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -1170,21 +1170,15 @@
     },
     "42647": {
       "price": 5.85,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "each",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 5.85,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 5.85,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 5.85,
@@ -1235,6 +1229,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 5.85,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 5.85,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -1243,21 +1243,15 @@
     },
     "42658": {
       "price": 14.85,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 14.85,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 14.85,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 14.85,
@@ -1308,6 +1302,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 14.85,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 14.85,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -1316,21 +1316,15 @@
     },
     "42725": {
       "price": 24.5,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 24.5,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 24.05,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 24.05,
@@ -1381,6 +1375,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 24.5,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 24.5,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -1389,21 +1389,15 @@
     },
     "43431": {
       "price": 7.59,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 7.59,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 9.09,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 8.85,
@@ -1454,6 +1448,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 7.59,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 7.59,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -1462,21 +1462,15 @@
     },
     "44137": {
       "price": 53.35,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 53.35,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-10T13:00:54.983Z",
-          "price": 53.09,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 49.09,
@@ -1527,6 +1521,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 53.35,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 53.35,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -1535,21 +1535,15 @@
     },
     "44146": {
       "price": 15.25,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 15.25,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 14.5,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 14.5,
@@ -1600,6 +1594,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 15.25,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 15.25,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -1608,21 +1608,15 @@
     },
     "44211": {
       "price": 4.35,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 4.35,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 4.35,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 4.35,
@@ -1673,6 +1667,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 4.35,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 4.35,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -1681,21 +1681,15 @@
     },
     "45900": {
       "price": 5.35,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 5.35,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 5.29,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 5.29,
@@ -1746,6 +1740,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 5.35,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 5.35,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -1827,21 +1827,15 @@
     },
     "51457": {
       "price": 29.79,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 29.79,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 30.09,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 29.79,
@@ -1892,6 +1886,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 29.79,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 29.79,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -1900,21 +1900,15 @@
     },
     "53556": {
       "price": 20.05,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 20.05,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 20.05,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 20.05,
@@ -1965,6 +1959,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 20.05,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 20.05,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -1973,21 +1973,15 @@
     },
     "55519": {
       "price": 9.75,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "each",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 9.75,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 9.75,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 9.75,
@@ -2038,6 +2032,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 9.75,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 9.75,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -2046,21 +2046,15 @@
     },
     "55523": {
       "price": 9.89,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 9.89,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 9.89,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 9.89,
@@ -2111,6 +2105,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 9.89,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 9.89,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -2119,21 +2119,15 @@
     },
     "64046": {
       "price": 5.09,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 5.09,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 5.09,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 5.09,
@@ -2184,6 +2178,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 5.09,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 5.09,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -2192,21 +2192,15 @@
     },
     "64120": {
       "price": 2.99,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 2.99,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 2.99,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 2.99,
@@ -2257,6 +2251,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 2.99,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 2.99,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -2265,21 +2265,15 @@
     },
     "69778": {
       "price": 23.85,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 23.85,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 23.85,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 23.85,
@@ -2330,6 +2324,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 23.85,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 23.85,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -2338,21 +2338,15 @@
     },
     "69810": {
       "price": 8.42,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 8.42,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 8.42,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 8.42,
@@ -2406,26 +2400,26 @@
           "price": 8.42,
           "source": "scraped_rd",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 8.42,
+          "source": "scraped_rd",
+          "confidence": "medium"
         }
       ]
     },
     "77200": {
-      "price": 65.2,
-      "date": "2026-12-21T13:00:55.313Z",
+      "price": 67.2,
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 65.2,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-10T13:00:54.983Z",
-          "price": 63.6,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-11T13:00:55.446Z",
           "price": 63.6,
@@ -2479,26 +2473,26 @@
           "price": 65.2,
           "source": "scraped_rd",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 67.2,
+          "source": "scraped_rd",
+          "confidence": "medium"
         }
       ]
     },
     "77232": {
-      "price": 62,
-      "date": "2026-12-21T13:00:55.313Z",
+      "price": 63.2,
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 62,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 59.6,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 59.6,
@@ -2550,6 +2544,12 @@
         {
           "date": "2026-12-21T13:00:55.313Z",
           "price": 62,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 63.2,
           "source": "scraped_rd",
           "confidence": "medium"
         }
@@ -2557,21 +2557,15 @@
     },
     "77658": {
       "price": 61.2,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 61.2,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 61.2,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 61.2,
@@ -2622,6 +2616,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 61.2,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 61.2,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -2702,22 +2702,16 @@
       ]
     },
     "79042": {
-      "price": 258.82,
-      "date": "2026-12-21T13:00:55.313Z",
+      "price": 259.15,
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 258.82,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 258.01,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 258.01,
@@ -2769,28 +2763,28 @@
         {
           "date": "2026-12-21T13:00:55.313Z",
           "price": 258.82,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 259.15,
           "source": "scraped_rd",
           "confidence": "medium"
         }
       ]
     },
     "79152": {
-      "price": 8.35,
-      "date": "2026-12-21T13:00:55.313Z",
+      "price": 8.3,
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 8.35,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 8.09,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 8.09,
@@ -2842,6 +2836,12 @@
         {
           "date": "2026-12-21T13:00:55.313Z",
           "price": 8.35,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 8.3,
           "source": "scraped_rd",
           "confidence": "medium"
         }
@@ -2849,21 +2849,15 @@
     },
     "86525": {
       "price": 5.19,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 5.19,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 5,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 5,
@@ -2914,6 +2908,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 5.19,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 5.19,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -2922,21 +2922,15 @@
     },
     "86527": {
       "price": 5.05,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 5.05,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 4.85,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 4.85,
@@ -2987,6 +2981,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 5.05,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 5.05,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -2994,22 +2994,16 @@
       ]
     },
     "370496": {
-      "price": 4.39,
-      "date": "2026-12-21T13:00:55.313Z",
+      "price": 4.4,
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 4.39,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 4.39,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 4.39,
@@ -3061,6 +3055,12 @@
         {
           "date": "2026-12-21T13:00:55.313Z",
           "price": 4.39,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 4.4,
           "source": "scraped_rd",
           "confidence": "medium"
         }
@@ -3068,21 +3068,15 @@
     },
     "440038": {
       "price": 17.94,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 17.94,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 17.94,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 17.94,
@@ -3133,6 +3127,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 17.94,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 17.94,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -3141,21 +3141,15 @@
     },
     "440039": {
       "price": 17.94,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 17.94,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 17.94,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 17.94,
@@ -3206,6 +3200,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 17.94,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 17.94,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -3214,21 +3214,15 @@
     },
     "440040": {
       "price": 17.94,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 17.94,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 17.94,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 17.94,
@@ -3279,6 +3273,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 17.94,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 17.94,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -3287,21 +3287,15 @@
     },
     "490266": {
       "price": 44.45,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 44.45,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 44.45,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 44.45,
@@ -3352,6 +3346,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 44.45,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 44.45,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -3360,21 +3360,15 @@
     },
     "860043": {
       "price": 7.95,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 7.95,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 7.95,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 7.95,
@@ -3425,6 +3419,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 7.95,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 7.95,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -3433,21 +3433,15 @@
     },
     "860044": {
       "price": 6.79,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 6.79,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 6.79,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 6.79,
@@ -3498,6 +3492,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 6.79,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 6.79,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -3506,21 +3506,15 @@
     },
     "860135": {
       "price": 6.39,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 6.39,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 6.39,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 6.39,
@@ -3571,6 +3565,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 6.39,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 6.39,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -3652,21 +3652,15 @@
     },
     "1020077": {
       "price": 37.25,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 37.25,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 37.25,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 37.25,
@@ -3717,6 +3711,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 37.25,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 37.25,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -3725,21 +3725,15 @@
     },
     "1020152": {
       "price": 16.29,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 16.29,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 16.15,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 16.25,
@@ -3790,6 +3784,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 16.29,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 16.29,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -3798,21 +3798,15 @@
     },
     "1070496": {
       "price": 9.69,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 9.69,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 9.69,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 9.69,
@@ -3863,6 +3857,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 9.69,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 9.69,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -3871,21 +3871,15 @@
     },
     "1440203": {
       "price": 10.9,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 10.9,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 10.9,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 10.9,
@@ -3939,26 +3933,26 @@
           "price": 10.9,
           "source": "scraped_rd",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 10.9,
+          "source": "scraped_rd",
+          "confidence": "medium"
         }
       ]
     },
     "1440528": {
-      "price": 24.09,
-      "date": "2026-12-21T13:00:55.313Z",
+      "price": 24.05,
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 24.09,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-05T13:00:56.151Z",
-          "price": 24.09,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-06T13:00:56.784Z",
           "price": 24.05,
@@ -4012,26 +4006,26 @@
           "price": 24.09,
           "source": "scraped_rd",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 24.05,
+          "source": "scraped_rd",
+          "confidence": "medium"
         }
       ]
     },
     "1530438": {
       "price": 7.4,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 7.4,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-10T13:00:54.983Z",
-          "price": 7.4,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-11T13:00:55.446Z",
           "price": 7.4,
@@ -4085,26 +4079,26 @@
           "price": 7.4,
           "source": "scraped_rd",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 7.4,
+          "source": "scraped_rd",
+          "confidence": "medium"
         }
       ]
     },
     "1810019": {
       "price": 97.39,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 97.39,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 94.95,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 94.95,
@@ -4158,26 +4152,26 @@
           "price": 97.39,
           "source": "scraped_rd",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 97.39,
+          "source": "scraped_rd",
+          "confidence": "medium"
         }
       ]
     },
     "2010066": {
       "price": 8.55,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 8.55,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 8.55,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 8.55,
@@ -4231,26 +4225,26 @@
           "price": 8.55,
           "source": "scraped_rd",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 8.55,
+          "source": "scraped_rd",
+          "confidence": "medium"
         }
       ]
     },
     "2061212": {
       "price": 9.15,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 9.15,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 9.15,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 9.15,
@@ -4301,6 +4295,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 9.15,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 9.15,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -4309,21 +4309,15 @@
     },
     "2550012": {
       "price": 8.09,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 8.09,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 8.09,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 8.09,
@@ -4374,6 +4368,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 8.09,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 8.09,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -4382,21 +4382,15 @@
     },
     "2550014": {
       "price": 10.05,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 10.05,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 10.05,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 10.05,
@@ -4447,6 +4441,12 @@
         },
         {
           "date": "2026-12-21T13:00:55.313Z",
+          "price": 10.05,
+          "source": "scraped_rd",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
           "price": 10.05,
           "source": "scraped_rd",
           "confidence": "medium"
@@ -4528,21 +4528,15 @@
     },
     "2910159": {
       "price": 7.65,
-      "date": "2026-12-21T13:00:55.313Z",
+      "date": "2026-12-22T13:00:53.886Z",
       "unit": "case",
       "confidence": "medium",
       "source": "scraped_rd",
       "rawScraped": null,
-      "scrapedAt": "2026-12-21T13:00:55.313Z",
+      "scrapedAt": "2026-12-22T13:00:53.886Z",
       "prevPrice": 7.65,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:00:55.803Z",
-          "price": 7.65,
-          "source": "scraped_rd",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:00:55.560Z",
           "price": 7.65,
@@ -4596,6 +4590,12 @@
           "price": 7.65,
           "source": "scraped_rd",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:00:53.886Z",
+          "price": 7.65,
+          "source": "scraped_rd",
+          "confidence": "medium"
         }
       ]
     }
@@ -4603,21 +4603,15 @@
   "sysco": {
     "12728": {
       "price": 38.2,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "6914451",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 38.2,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 38.2,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 38.2,
@@ -4668,6 +4662,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 38.2,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 38.2,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -4676,21 +4676,15 @@
     },
     "13417": {
       "price": 38.7,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "2638660",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 38.7,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 38.7,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 38.7,
@@ -4744,26 +4738,26 @@
           "price": 38.7,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 38.7,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "16200": {
       "price": 31.47,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4062337",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 31.47,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 31.47,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 31.47,
@@ -4817,26 +4811,26 @@
           "price": 31.47,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 31.47,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "21039": {
       "price": 23.25,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "2886075",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 23.25,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 23.25,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 23.25,
@@ -4890,26 +4884,26 @@
           "price": 23.25,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 23.25,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "21051": {
       "price": 20.6,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "5087572",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 20.6,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 20.6,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 20.6,
@@ -4963,26 +4957,26 @@
           "price": 20.6,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 20.6,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "29268": {
       "price": 71.89,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "5517701",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 71.89,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 71.89,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 71.89,
@@ -5036,26 +5030,26 @@
           "price": 71.89,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 71.89,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "40138": {
       "price": 5.24,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "7350788",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 5.24,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 5.26,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 5.26,
@@ -5109,26 +5103,26 @@
           "price": 5.24,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 5.24,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "40212": {
       "price": 62.41,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "5106388",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 62.41,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 62.41,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 62.41,
@@ -5182,26 +5176,26 @@
           "price": 62.41,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 62.41,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "42504": {
       "price": 10.07,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "7410640",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 10.07,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 10.38,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 10.38,
@@ -5255,26 +5249,26 @@
           "price": 10.07,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 10.07,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "42513": {
       "price": 52.01,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "1184902",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 52.01,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 52.01,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 52.01,
@@ -5328,26 +5322,26 @@
           "price": 52.01,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 52.01,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "42545": {
       "price": 18.27,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "1094721",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 18.27,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 17.2,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 17.2,
@@ -5401,26 +5395,26 @@
           "price": 18.27,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 18.27,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "42566": {
       "price": 18.69,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "2219095",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 18.69,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 18.88,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 18.88,
@@ -5474,26 +5468,26 @@
           "price": 18.69,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 18.69,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "42570": {
       "price": 34.62,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "2252013",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 34.62,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 35.65,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 35.65,
@@ -5547,26 +5541,26 @@
           "price": 34.62,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 34.62,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "42606": {
       "price": 25.32,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "1243724",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 25.32,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 45.02,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 45.02,
@@ -5620,26 +5614,26 @@
           "price": 25.32,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 25.32,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "42647": {
       "price": 7.78,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "2037125",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 7.78,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 8.54,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 8.54,
@@ -5693,26 +5687,26 @@
           "price": 7.78,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 7.78,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "42658": {
       "price": 12.51,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "1094663",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 12.51,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 11.95,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 11.95,
@@ -5766,26 +5760,26 @@
           "price": 12.51,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 12.51,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "42706": {
       "price": 28.05,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "1910231",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 28.05,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 27.67,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 27.67,
@@ -5839,26 +5833,26 @@
           "price": 28.05,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 28.05,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "42725": {
       "price": 30.94,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "1543164",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 30.94,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 34.08,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 34.08,
@@ -5909,6 +5903,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 30.94,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 30.94,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -5917,21 +5917,15 @@
     },
     "44137": {
       "price": 69.96,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "7007376",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 69.96,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 78.53,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 78.53,
@@ -5982,6 +5976,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 69.96,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 69.96,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -5990,21 +5990,15 @@
     },
     "44146": {
       "price": 103.94,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "1821537",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 103.94,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 104.14,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 104.14,
@@ -6055,6 +6049,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 103.94,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 103.94,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -6063,21 +6063,15 @@
     },
     "44211": {
       "price": 20.79,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "1675925",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 20.79,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 21.01,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 21.01,
@@ -6128,6 +6122,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 20.79,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 20.79,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -6136,21 +6136,15 @@
     },
     "45900": {
       "price": 16.36,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4113049",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 16.36,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 16.36,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 16.36,
@@ -6201,6 +6195,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 16.36,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 16.36,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -6209,21 +6209,15 @@
     },
     "51457": {
       "price": 27.89,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "0496671",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 27.89,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 27.89,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 27.89,
@@ -6274,6 +6268,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 27.89,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 27.89,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -6282,21 +6282,15 @@
     },
     "53556": {
       "price": 16.64,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4014684",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 16.64,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 16.64,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 16.64,
@@ -6347,6 +6341,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 16.64,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 16.64,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -6355,21 +6355,15 @@
     },
     "55523": {
       "price": 38.05,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4063095",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 38.05,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 38.05,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 38.05,
@@ -6420,6 +6414,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 38.05,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 38.05,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -6428,21 +6428,15 @@
     },
     "64046": {
       "price": 63.09,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "2523833",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 63.09,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 63.09,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 63.09,
@@ -6493,6 +6487,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 63.09,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 63.09,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -6501,21 +6501,15 @@
     },
     "64120": {
       "price": 49.67,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "6988158",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 49.67,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 49.67,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 49.67,
@@ -6569,26 +6563,26 @@
           "price": 49.67,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 49.67,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "69810": {
       "price": 38.99,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4014973",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 38.99,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 38.99,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 38.99,
@@ -6642,26 +6636,26 @@
           "price": 38.99,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 38.99,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "77200": {
       "price": 61.06,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "6344790",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 61.06,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 58.47,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 58.47,
@@ -6712,6 +6706,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 61.06,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 61.06,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -6720,21 +6720,15 @@
     },
     "77232": {
       "price": 57.51,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "5231238",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 57.51,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 54.07,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 54.07,
@@ -6785,6 +6779,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 57.51,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 57.51,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -6793,21 +6793,15 @@
     },
     "77658": {
       "price": 57.03,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "0868459",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 57.03,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 57.03,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 57.03,
@@ -6858,6 +6852,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 57.03,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 57.03,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -6939,21 +6939,15 @@
     },
     "79152": {
       "price": 12.06,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "3879962",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 12.06,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 12.52,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 12.52,
@@ -7004,6 +6998,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 12.06,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 12.06,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -7012,21 +7012,15 @@
     },
     "86525": {
       "price": 48.77,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "1053826",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 48.77,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 48.84,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 48.84,
@@ -7077,6 +7071,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 48.77,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 48.77,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -7085,21 +7085,15 @@
     },
     "86527": {
       "price": 31.01,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "3960200",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 31.01,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 31.01,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 31.01,
@@ -7150,6 +7144,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 31.01,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 31.01,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -7158,21 +7158,15 @@
     },
     "370496": {
       "price": 18.71,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4676306",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 18.71,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 18.71,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 18.71,
@@ -7223,6 +7217,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 18.71,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 18.71,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -7231,21 +7231,15 @@
     },
     "860043": {
       "price": 35.07,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4002325",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 35.07,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 35.07,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 35.07,
@@ -7296,6 +7290,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 35.07,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 35.07,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -7304,21 +7304,15 @@
     },
     "860044": {
       "price": 31.99,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4978884",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 31.99,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 31.99,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 31.99,
@@ -7369,6 +7363,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 31.99,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 31.99,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -7377,21 +7377,15 @@
     },
     "860135": {
       "price": 32.11,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4978856",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 32.11,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 32.11,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 32.11,
@@ -7445,26 +7439,26 @@
           "price": 32.11,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 32.11,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "1020075": {
       "price": 41.62,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4119079",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 41.62,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 41.77,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 41.77,
@@ -7515,6 +7509,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 41.62,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 41.62,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -7523,21 +7523,15 @@
     },
     "1020077": {
       "price": 35.52,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4518403",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 35.52,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 35.52,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 35.52,
@@ -7588,6 +7582,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 35.52,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 35.52,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -7596,21 +7596,15 @@
     },
     "1020152": {
       "price": 33.23,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "3355757",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 33.23,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 33.23,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 33.23,
@@ -7661,6 +7655,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 33.23,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 33.23,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -7669,25 +7669,19 @@
     },
     "1053826": {
       "price": 48.77,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "1070496": {
       "price": 12.84,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4564894",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 12.84,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 12.84,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 12.84,
@@ -7738,6 +7732,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 12.84,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 12.84,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -7746,41 +7746,35 @@
     },
     "1094663": {
       "price": 12.51,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "1094721": {
       "price": 18.27,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "1184902": {
       "price": 52.01,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "1243724": {
       "price": 25.32,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "1425982": {
       "price": 49.43,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "1440203": {
       "price": 41.69,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "2822379",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 41.69,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 41.69,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 41.69,
@@ -7834,26 +7828,26 @@
           "price": 41.69,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 41.69,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "1440528": {
-      "price": 45.8,
-      "date": "2026-12-21T13:07:05.513Z",
+      "price": 25.32,
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "7102961",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 45.8,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 45.8,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 45.8,
@@ -7907,26 +7901,26 @@
           "price": 45.8,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 25.32,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "1530438": {
       "price": 41.36,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "6935464",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 41.36,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 41.36,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 41.36,
@@ -7980,16 +7974,22 @@
           "price": 41.36,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 41.36,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "1543164": {
       "price": 30.94,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "1675925": {
       "price": 20.79,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "1803287": {
       "price": 36.36,
@@ -7997,29 +7997,23 @@
     },
     "1821537": {
       "price": 103.94,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "1910231": {
       "price": 28.05,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "2010066": {
       "price": 42.81,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "9903790",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 42.81,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 42.81,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 42.81,
@@ -8073,30 +8067,30 @@
           "price": 42.81,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 42.81,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "2037125": {
       "price": 7.78,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "2061212": {
       "price": 9.41,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "8379251",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 9.41,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 9.41,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 9.41,
@@ -8147,6 +8141,12 @@
         },
         {
           "date": "2026-12-21T13:07:05.513Z",
+          "price": 9.41,
+          "source": "scraped_sysco",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
           "price": 9.41,
           "source": "scraped_sysco",
           "confidence": "medium"
@@ -8155,33 +8155,27 @@
     },
     "2219095": {
       "price": 18.69,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "2252013": {
       "price": 34.62,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "2523833": {
       "price": 63.09,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "2550012": {
       "price": 28.61,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4112262",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 28.61,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 28.61,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 28.61,
@@ -8235,26 +8229,26 @@
           "price": 28.61,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 28.61,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "2620442": {
       "price": 49.43,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "1425982",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 49.43,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 49.43,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 49.43,
@@ -8308,38 +8302,38 @@
           "price": 49.43,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 49.43,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "2638660": {
       "price": 38.7,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "2822379": {
       "price": 41.69,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "2886075": {
       "price": 23.25,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "2910159": {
       "price": 37.21,
-      "date": "2026-12-21T13:07:05.513Z",
+      "date": "2026-12-22T13:07:00.521Z",
       "syscoUpc": "4073441",
       "rdMult": 1,
       "confidence": "medium",
       "source": "scraped_sysco",
-      "scrapedAt": "2026-12-21T13:07:05.513Z",
+      "scrapedAt": "2026-12-22T13:07:00.521Z",
       "prevPrice": 37.21,
       "validatedBy": null,
       "auditLog": [
-        {
-          "date": "2026-12-12T13:07:49.619Z",
-          "price": 37.21,
-          "source": "scraped_sysco",
-          "confidence": "medium"
-        },
         {
           "date": "2026-12-13T13:07:14.236Z",
           "price": 37.21,
@@ -8393,143 +8387,149 @@
           "price": 37.21,
           "source": "scraped_sysco",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-22T13:07:00.521Z",
+          "price": 37.21,
+          "source": "scraped_sysco",
+          "confidence": "medium"
         }
       ]
     },
     "3355757": {
       "price": 33.23,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "3879962": {
       "price": 12.06,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "3960200": {
       "price": 31.01,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4002325": {
       "price": 35.07,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4014684": {
       "price": 16.64,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4014973": {
       "price": 38.99,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4062337": {
       "price": 31.47,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4063095": {
       "price": 38.05,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4073441": {
       "price": 37.21,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4112262": {
       "price": 28.61,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4113049": {
       "price": 16.36,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4119079": {
       "price": 41.62,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4518403": {
       "price": 35.52,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4564894": {
       "price": 12.84,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4676306": {
       "price": 18.71,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4978856": {
       "price": 32.11,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "4978884": {
       "price": 31.99,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "5087572": {
       "price": 20.6,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "5106388": {
       "price": 62.41,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "5231238": {
       "price": 57.51,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "5517701": {
       "price": 71.89,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "6344790": {
       "price": 61.06,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "6914451": {
       "price": 38.2,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "6935464": {
       "price": 41.36,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "6988158": {
       "price": 49.67,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "7007376": {
       "price": 69.96,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "7102961": {
-      "price": 45.8,
-      "date": "2026-12-21T13:07:05.513Z"
+      "price": 25.32,
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "7350788": {
       "price": 5.24,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "7410640": {
       "price": 10.07,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "8379251": {
       "price": 9.41,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "9903790": {
       "price": 42.81,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "0868459": {
       "price": 57.03,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     },
     "0496671": {
       "price": 27.89,
-      "date": "2026-12-21T13:07:05.513Z"
+      "date": "2026-12-22T13:07:00.521Z"
     }
   },
-  "lastUpdated": "2026-12-21T13:07:05.514Z",
+  "lastUpdated": "2026-12-22T13:07:00.527Z",
   "oos": {
     "rd": [],
     "sysco": []
